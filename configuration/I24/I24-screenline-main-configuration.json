@@ -1,0 +1,877 @@
+[
+    {
+        "screenline_name": "ScreenLine 1",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "Almaville Rd",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "170464",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["660076350_6"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "Bell Rd",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "144641",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["108161966_2"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "Tusculum Rd",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "119270",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["19464469_5"]
+                    }
+                }
+            },
+            "3": {
+                "line_name": "Haywood Ln",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "117288",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["108162424_4"]
+                    }
+                }
+            },
+            "4": {
+                "line_name": "Harding PI",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "144715",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["635078361_0", "108162426_0"]
+                    }
+                }
+            },
+            "5": {
+                "line_name": "Mc Call St",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "117265",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["19483501_2"]
+                    }
+                }
+            },
+            "6": {
+                "line_name": "Thompson Ln",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "144088",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["289451309_2", "27941023_0"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 2",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "Almaville Rd",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "170483",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["748834029_1", "108162486_2"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "W. Sam Ridley Pkwy",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "170521",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["19596001_0", "108269525_0"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "Waldron Rd",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "156915",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["159936720_28"]
+                    }
+                }
+            },
+            "3": {
+                "line_name": "Old Hickory Blv",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "144418",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["19472528_8"]
+                    }
+                }
+            },
+            "4": {
+                "line_name": "Bell Rd",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "144663",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["711258647_12"]
+                    }
+                }
+            },
+            "5": {
+                "line_name": "Una-Antioch Pk",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "119358",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["19481009_2"]
+                    }
+                }
+            },
+            "6": {
+                "line_name": "Harding Pl",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "144732",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["635078357_4", "697050373_0"]
+                    }
+                }
+            },
+            "7": {
+                "line_name": "Briley Pkwy",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "144117",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["107356614_0", "107356646_0"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 3",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-24 South of I-840",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "169518",
+                        "link_direction": "EB",
+                        "replica_id": ["1105742137_0"]
+                    },
+                    "1": {
+                        "link_id": "205906",
+                        "link_direction": "EB",
+                        "replica_id": ["1105742137_0"]
+                    },
+                    "2": {
+                        "link_id": "169611",
+                        "link_direction": "WB",
+                        "replica_id": ["41440726_0"]
+                    },
+                    "3": {
+                        "link_id": "205889",
+                        "link_direction": "WB",
+                        "replica_id": ["41440726_0"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLie 4",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-840 West of I-24",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "170771",
+                        "link_direction": "EB",
+                        "replica_id": ["995543264_1"]
+                    },
+                    "1": {
+                        "link_id": "170847",
+                        "link_direction": "WB",
+                        "replica_id": ["974948026_0"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 5",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-840 East of I-24",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "170786",
+                        "link_direction": "EB",
+                        "replica_id": ["19603288_0"]
+                    },
+                    "1": {
+                        "link_id": "170845",
+                        "link_direction": "WB",
+                        "replica_id": ["41170450_1"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 6",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-24 North of I-840",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "169499",
+                        "link_direction": "EB",
+                        "replica_id": ["173720360_0"]
+                    },
+                    "1": {
+                        "link_id": "205865",
+                        "link_direction": "EB",
+                        "replica_id": ["173720360_0"]
+                    },
+                    "2": {
+                        "link_id": "206272",
+                        "link_direction": "WB",
+                        "replica_id": ["173720359_1"]
+                    },
+                    "3": {
+                        "link_id": "206273",
+                        "link_direction": "WB",
+                        "replica_id": ["173720359_1"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US-41 between I-840 and SR 102",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "169712",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["108269633_0", "83997581_21"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "Almaville Rd between I-840 and I-24",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "170446",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["108162409_58"]
+                    }
+                }
+            },
+            "3": {
+                "line_name": "Nolensville Rd North of I-840",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "190447",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["1057918302_12"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 7",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-24 between SR 102 and SR 266",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "205754",
+                        "link_direction": "EB",
+                        "replica_id": ["173720356_1"]
+                    },
+                    "1": {
+                        "link_id": "205986",
+                        "link_direction": "EB",
+                        "replica_id": ["173720356_1"]
+                    },
+                    "2": {
+                        "link_id": "205756",
+                        "link_direction": "WB",
+                        "replica_id": ["173720358_0"]
+                    },
+                    "3": {
+                        "link_id": "205988",
+                        "link_direction": "WB",
+                        "replica_id": ["173720358_0"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US-41 between SR 102 and SR 266",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "169683",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["987316874_0", "108269097_13"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "Nolensville Rd between Osburn Rd and Rocky Fork Rd",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "190454",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["626503139_68"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 8",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-24 between SR 266 and Waldron Rd",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "169465",
+                        "link_direction": "EB",
+                        "replica_id": ["989403182_0"]
+                    },
+                    "1": {
+                        "link_id": "205864",
+                        "link_direction": "EB",
+                        "replica_id": ["989403182_0"]
+                    },
+                    "2": {
+                        "link_id": "169624",
+                        "link_direction": "WB",
+                        "replica_id": ["975594796_0"]
+                    },
+                    "3": {
+                        "link_id": "205859",
+                        "link_direction": "WB",
+                        "replica_id": ["975594796_0"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US-41 between SR 266 and Old Nashville Hwy",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "169656",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["108269392_7", "1067810506_0"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "Nolensville Rd South of Rocky Fork Rd",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "190462",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["688601635_10"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 9",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-24 between SR 171 and Old Franklin",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "207097",
+                        "link_direction": "EB",
+                        "replica_id": ["963570020_1"]
+                    },
+                    "1": {
+                        "link_id": "205809",
+                        "link_direction": "EB",
+                        "replica_id": ["963570020_1"]
+                    },
+                    "2": {
+                        "link_id": "141486",
+                        "link_direction": "WB",
+                        "replica_id": ["977008894_0"]
+                    },
+                    "3": {
+                        "link_id": "205823",
+                        "link_direction": "WB",
+                        "replica_id": ["977008894_0"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US-41 between Partheon Blv and SR 171",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "142398",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["711683032_39"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "US-41A between Burkitt Rd and TN 253",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "142703",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["19756135_8", "19756135_8"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 10",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-24 between TN 254 and Haywood Rd",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141448",
+                        "link_direction": "EB",
+                        "replica_id": ["108162443_1"]
+                    },
+                    "1": {
+                        "link_id": "205907",
+                        "link_direction": "EB",
+                        "replica_id": ["108162443_1"]
+                    },
+                    "2": {
+                        "link_id": "141490",
+                        "link_direction": "WB",
+                        "replica_id": ["108162065_0"]
+                    },
+                    "3": {
+                        "link_id": "205861",
+                        "link_direction": "WB",
+                        "replica_id": ["108162065_0"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US-41 between Bell Rd and Una Antioch Pike",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "142367",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["634001000_15"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "Antioch Pike between Haywood and Blue Hole",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "117241",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["747778725_14"]
+                    }
+                }
+            },
+            "3": {
+                "line_name": "US-41A between Bell Rd and Tusculum Rd",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "142752",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["1059889614_0", "614647109_12"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 11",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-24 between Haywood and SR 255",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "207159",
+                        "link_direction": "SB",
+                        "replica_id": ["975552233_0"]
+                    },
+                    "1": {
+                        "link_id": "205857",
+                        "link_direction": "SB",
+                        "replica_id": ["975552233_0"]
+                    },
+                    "2": {
+                        "link_id": "141493",
+                        "link_direction": "NB",
+                        "replica_id": ["124809170_0"]
+                    },
+                    "3": {
+                        "link_id": "205856",
+                        "link_direction": "NB",
+                        "replica_id": ["124809170_0"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US-41 between Una Antioch and SR 255",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "142353",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["283638741_5"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "Antioch Pike between Haywood Ln and Harding Pl",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "117252",
+                        "link_direction": "NB/SB",
+                        "replica_id": ["1070315067_26"]
+                    }
+                }
+            },
+            "3": {
+                "line_name": "US-41A between Haywood Ln and Wallace Rd",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "142767",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["62094356_1"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 12",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-24 between SR 255 and SR 155",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141425",
+                        "link_direction": "SB",
+                        "replica_id": ["277208919_0"]
+                    },
+                    "1": {
+                        "link_id": "141495",
+                        "link_direction": "NB",
+                        "replica_id": ["976873440_1"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US-41 between SR 255 and SR 155",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "142341",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["120254889_0"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "Antioch Pike North of Harding Pl",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "117260",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["1070315067_71"]
+                    }
+                }
+            },
+            "3": {
+                "line_name": "US-41A between SR 255 and McCall St",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "142788",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["707283283_8"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 13",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-440 between I-65 and US-41A",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "142056",
+                        "link_direction": "EB",
+                        "replica_id": ["123422443_0"]
+                    },
+                    "1": {
+                        "link_id": "142081",
+                        "link_direction": "WB",
+                        "replica_id": ["974933595_2"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 14",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-40 between SR 255 and Bell Rd",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141724",
+                        "link_direction": "EB",
+                        "replica_id": ["39495812_0"]
+                    },
+                    "1": {
+                        "link_id": "205764",
+                        "link_direction": "EB",
+                        "replica_id": ["39495812_0"]
+                    },
+                    "2": {
+                        "link_id": "141752",
+                        "link_direction": "WB",
+                        "replica_id": ["172869220_0"]
+                    },
+                    "3": {
+                        "link_id": "205945",
+                        "link_direction": "WB",
+                        "replica_id": ["172869220_0"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US-70 between Stewarts St and SR 255",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "143402",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["1027350836_7"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 15",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "Lebanon Pike between McGavock and SR 155",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "143386",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["635079257_19"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "Elm Hill between SR 255 and McGavock",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "117156",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["634020721_4"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "I-40 between SR 255 and SR 155",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141707",
+                        "link_direction": "EB",
+                        "replica_id": ["634020713_0"]
+                    },
+                    "1": {
+                        "link_id": "205886",
+                        "link_direction": "EB",
+                        "replica_id": ["634020713_0"]
+                    },
+                    "2": {
+                        "link_id": "141755",
+                        "link_direction": "WB",
+                        "replica_id": ["634020712_0"]
+                    },
+                    "3": {
+                        "link_id": "205917",
+                        "link_direction": "WB",
+                        "replica_id": ["634020712_0"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 16",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "US-70 between Spence Ln and SR 155",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "143356",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["746906073_8"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "Elm Hill between Spence Ln and Massman Dr",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "117183",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["83003209_56"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "I-40 between Spence Ln and SR 155",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141690",
+                        "link_direction": "EB",
+                        "replica_id": ["592220888_0"]
+                    },
+                    "1": {
+                        "link_id": "207101",
+                        "link_direction": "WB",
+                        "replica_id": ["120905445_0"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 17",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "Downtown Loop",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141665",
+                        "link_direction": "EB",
+                        "replica_id": ["180644708_0"]
+                    },
+                    "1": {
+                        "link_id": "141764",
+                        "link_direction": "WB",
+                        "replica_id": ["120905438_0"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 18",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-24 Downtown loop",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141384",
+                        "link_direction": "SB",
+                        "replica_id": ["121304375_0"]
+                    },
+                    "1": {
+                        "link_id": "141505",
+                        "link_direction": "NB",
+                        "replica_id": ["121304367_0"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 19",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-440 between I24 and US-41A",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "142070",
+                        "link_direction": "EB",
+                        "replica_id": ["182954735_0"]
+                    },
+                    "1": {
+                        "link_id": "142078",
+                        "link_direction": "WB",
+                        "replica_id": ["123422448_1"]
+                    }
+                }
+            }
+        }
+    }
+]

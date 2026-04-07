@@ -1,0 +1,815 @@
+[
+    {
+        "location": "Gantry 1",
+        "section": 1,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-40": {
+                        "dir": "AB",
+                        "GP": [141682],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [207788]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-40": {
+                        "dir": "AB",
+                        "GP": [198404],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208787]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 2",
+        "section": 2,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-40": {
+                        "dir": "AB",
+                        "GP": [141691,207893],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208202]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-40": {
+                        "dir": "AB",
+                        "GP": [207101],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208841]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 3",
+        "section": 3,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141396, 199042],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [207885]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141501],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208792]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 4",
+        "section": 4,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141407],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [207680]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141499],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [207883]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 5",
+        "section": 5,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [208516],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [207685]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141495],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [207966]
+                    }
+                }
+            }
+        }       
+    },
+    {
+        "location": "Gantry 6",
+        "section": 6,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [207159],
+                        "HOV": [207857],
+                        "CD": [],
+                        "EL": [207964]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [207978],
+                        "HOV": [205856],
+                        "CD": [],
+                        "EL": [207977]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 7",
+        "section": 7,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [207983],
+                        "HOV": [205907],
+                        "CD": [],
+                        "EL": [207984]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [207989],
+                        "HOV": [205861],
+                        "CD": [],
+                        "EL": [207646]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 8",
+        "section": 8,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141459],
+                        "HOV": [205822],
+                        "CD": [],
+                        "EL": [207716]
+                    }
+                }
+            },
+            "WB": {
+                "corridor":{
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [207998],
+                        "HOV": [205824],
+                        "CD": [],
+                        "EL": [207999]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 9",
+        "section": 9,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [207097],
+                        "HOV": [205809],
+                        "CD": [],
+                        "EL": [208796]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141486],
+                        "HOV": [205823],
+                        "CD": [],
+                        "EL": [208794]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 10",
+        "section": 10,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [169448],
+                        "HOV": [205811],
+                        "CD": [],
+                        "EL": [207738]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [208798],
+                        "HOV": [205922],
+                        "CD": [],
+                        "EL": [207618]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 11",
+        "section": 11,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [169463],
+                        "HOV": [205864],
+                        "CD": [],
+                        "EL": [207744]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [169624],
+                        "HOV": [205859],
+                        "CD": [],
+                        "EL": [207611]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 12",
+        "section": 12,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [169486],
+                        "HOV": [205814],
+                        "CD": [],
+                        "EL": [207765]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [169621],
+                        "HOV": [205800],
+                        "CD": [],
+                        "EL": [207600]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 13",
+        "section": 13,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [169500],
+                        "HOV": [205865],
+                        "CD": [],
+                        "EL": [208802]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [207941],
+                        "HOV": [206273],
+                        "CD": [],
+                        "EL": [207904]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 14",
+        "section": 14,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [208445],
+                        "HOV": [206036],
+                        "CD": [],
+                        "EL": [207886]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141914],
+                        "HOV": [206040],
+                        "CD": [],
+                        "EL": [208433]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 15",
+        "section": 15,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [208445],
+                        "HOV": [206036],
+                        "CD": [],
+                        "EL": [208442]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141914],
+                        "HOV": [206040],
+                        "CD": [],
+                        "EL": [208433]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 16",
+        "section": 16,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141343],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208435]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141516],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208438]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 17",
+        "section": 17,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [190127],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208427]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141887],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208421]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 18",
+        "section": 18,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141357],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208420]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141513],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208818]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 19",
+        "section": 19,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141386],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208821]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141504],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208307]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 20",
+        "section": 20,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [208269],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208382]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [207937],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208836]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 21",
+        "section": 21,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141707],
+                        "HOV": [205886],
+                        "CD": [],
+                        "EL": [208392]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141755],
+                        "HOV": [205917],
+                        "CD": [],
+                        "EL": [208217]
+                    },
+                    "I-24-HOV": {
+                        "dir": "BA",
+                        "GP": [],
+                        "HOV": [205917],
+                        "CD": [],
+                        "EL": []
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 22",
+        "section": 22,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141707],
+                        "HOV": [205886],
+                        "CD": [],
+                        "EL": [208218]
+                    },
+                    "I-24-HOV": {
+                        "dir": "BA",
+                        "GP": [],
+                        "HOV": [205886],
+                        "CD": [],
+                        "EL": []
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141755],
+                        "HOV": [205917],
+                        "CD": [],
+                        "EL": [208217]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 23",
+        "section": 23,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [205673],
+                        "HOV": [205773],
+                        "CD": [],
+                        "EL": [208845]
+                    },
+                    "I-24-HOV": {
+                        "dir": "BA",
+                        "GP": [],
+                        "HOV": [205773],
+                        "CD": [],
+                        "EL": []
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141752],
+                        "HOV": [205768],
+                        "CD": [],
+                        "EL": [208226]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 24",
+        "section": 24,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141734],
+                        "HOV": [205873],
+                        "CD": [],
+                        "EL": [208244]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [141750],
+                        "HOV": [205762],
+                        "CD": [],
+                        "EL": [208245]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 25",
+        "section": 25,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [197348],
+                        "HOV": [205866],
+                        "CD": [],
+                        "EL": [208254]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [197463],
+                        "HOV": [205871],
+                        "CD": [],
+                        "EL": [208256]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 26",
+        "section": 26,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [208175],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208177]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [170845],
+                        "HOV": [],
+                        "CD": [],
+                        "EL": [208174]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 27",
+        "section": 27,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [169519],
+                        "HOV": [205906],
+                        "CD": [],
+                        "EL": [208361]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [169611],
+                        "HOV": [208363],
+                        "CD": [],
+                        "EL": [208871]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "location": "Gantry 28",
+        "section": 28,
+        "direction": {
+            "EB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [208146],
+                        "HOV": [205895],
+                        "CD": [],
+                        "EL": [208355]
+                    }
+                }
+            },
+            "WB": {
+                "corridor": {
+                    "I-24": {
+                        "dir": "AB",
+                        "GP": [169608],
+                        "HOV": [205894],
+                        "CD": [],
+                        "EL": [208349]
+                    },
+                    "I-24-HOV": {
+                        "dir": "BA",
+                        "GP": [],
+                        "HOV": [205894],
+                        "CD": [],
+                        "EL": []
+                    }
+                }
+            }
+        }
+    }
+]
+            

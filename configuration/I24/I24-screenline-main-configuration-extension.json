@@ -1,0 +1,695 @@
+[
+    {
+        "screenline_name": "ScreenLine 1",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "US99-US321",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "169560",
+                        "link_direction": "EB",
+                        "replica_id": ["989287780_1+"]
+                    },
+                    "1": {
+                        "link_id": "205926",
+                        "link_direction": "EB",
+                        "replica_id": []
+                    },
+                    "2": {
+                        "link_id": "169602",
+                        "link_direction": "WB",
+                        "replica_id": ["121304382_0+"]
+                    },
+                    "3": {
+                        "link_id": "205924",
+                        "link_direction": "WB",
+                        "replica_id": []
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 2",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "West of 99",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "170339",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["220781287_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 3",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "East of 99",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "170352",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["985136145_1+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 4",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "US96-US99",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "169548",
+                        "link_direction": "EB",
+                        "replica_id": ["41163145_0+"]
+                    },
+                    "1": {
+                        "link_id": "205927",
+                        "link_direction": "EB",
+                        "replica_id": []
+                    },
+                    "2": {
+                        "link_id": "169605",
+                        "link_direction": "WB",
+                        "replica_id": ["976303324_1+"]
+                    },
+                    "3": {
+                        "link_id": "205928",
+                        "link_direction": "WB",
+                        "replica_id": []
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 5",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "Medical - US 96",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "169530",
+                        "link_direction": "EB",
+                        "replica_id": ["172935534_0+"]
+                    },
+                    "1": {
+                        "link_id": "205895",
+                        "link_direction": "EB",
+                        "replica_id": []
+                    },
+                    "2": {
+                        "link_id": "169608",
+                        "link_direction": "WB",
+                        "replica_id": ["172938013_0+"]
+                    },
+                    "3": {
+                        "link_id": "205894",
+                        "link_direction": "WB",
+                        "replica_id": []
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 6",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-840 - US41",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "170786",
+                        "link_direction": "EB",
+                        "replica_id": ["41152849_1+"]
+                    },
+                    "1": {
+                        "link_id": "170845",
+                        "link_direction": "WB",
+                        "replica_id": ["41170450_3+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 7",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "US 41 - Sulphur Springs",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "170798",
+                        "link_direction": "EB",
+                        "replica_id": ["172938021_2+"]
+                    },
+                    "1": {
+                        "link_id": "206096",
+                        "link_direction": "WB",
+                        "replica_id": ["41126198_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 8",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "West of SR155",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "144083",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["635095006_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "East of U41-I440",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "142069",
+                        "link_direction": "EB",
+                        "replica_id": ["182954731_0+"]
+                    },
+                    "1": {
+                        "link_id": "142078",
+                        "link_direction": "WB",
+                        "replica_id": ["182954728_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 9",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "Thompson Ln",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "144061",
+                        "link_direction": "EB",
+                        "replica_id": ["27940859_0+"]
+                    },
+                    "1": {
+                        "link_id": "144061",
+                        "link_direction": "WB",
+                        "replica_id": ["1065774497_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "I-65 - US41A",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "142054",
+                        "link_direction": "EB",
+                        "replica_id": ["48729821_0+"]
+                    },
+                    "1": {
+                        "link_id": "142081",
+                        "link_direction": "WB",
+                        "replica_id": ["974933595_2+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 10",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "Woodmount Blvd",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "116243",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["634001125_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US431- I-65",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "142044",
+                        "link_direction": "EB",
+                        "replica_id": ["635461945_0+"]
+                    },
+                    "1": {
+                        "link_id": "142083",
+                        "link_direction": "WB",
+                        "replica_id": ["635461963_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 11",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "US 70",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "143404",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["337133131_1+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "SR255 - STEWART PIKE",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "141724",
+                        "link_direction": "EB",
+                        "replica_id": ["39495812_0+"]
+                    },
+                    "1": {
+                        "link_id": "205764",
+                        "link_direction": "EB",
+                        "replica_id": []
+                    },
+                    "2": {
+                        "link_id": "205674",
+                        "link_direction": "WB",
+                        "replica_id": ["172869220_0+"]
+                    },
+                    "3": {
+                        "link_id": "205945",
+                        "link_direction": "WB",
+                        "replica_id": []
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 12",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "US 70",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "143421",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["198485816_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "STEWART PIKE - US45",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "141733",
+                        "link_direction": "EB",
+                        "replica_id": ["172869219_0+"]
+                    },
+                    "1": {
+                        "link_id": "205873",
+                        "link_direction": "EB",
+                        "replica_id": []
+                    },
+                    "2": {
+                        "link_id": "141750",
+                        "link_direction": "WB",
+                        "replica_id": ["131826186_0+"]
+                    },
+                    "3": {
+                        "link_id": "205762",
+                        "link_direction": "WB",
+                        "replica_id": []
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 13",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "East of US 70",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "143452",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["633979425_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "East of US45",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "141746",
+                        "link_direction": "EB",
+                        "replica_id": ["172869218_0+"]
+                    },
+                    "1": {
+                        "link_id": "205866",
+                        "link_direction": "EB",
+                        "replica_id": []
+                    },
+                    "2": {
+                        "link_id": "141747",
+                        "link_direction": "WB",
+                        "replica_id": ["172869338_0+"]
+                    },
+                    "3": {
+                        "link_id": "205871",
+                        "link_direction": "WB",
+                        "replica_id": []
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 14",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "East of 4th Ave - Inner Loop",
+                "links_number": 3,
+                "links": {
+                    "0": {
+                        "link_id": "199070",
+                        "link_direction": "EB",
+                        "replica_id": ["180644729_0+"]
+                    },
+                    "1": {
+                        "link_id": "141665",
+                        "link_direction": "EB",
+                        "replica_id": ["180644708_0+"]
+                    },
+                    "2": {
+                        "link_id": "141764",
+                        "link_direction": "WB",
+                        "replica_id": ["120905438_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 15",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-65 - 6th ave - Inner Loop",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141659",
+                        "link_direction": "EB",
+                        "replica_id": ["276675370_0+"]
+                    },
+                    "1": {
+                        "link_id": "141766",
+                        "link_direction": "WB",
+                        "replica_id": ["180644717_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 16",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "West of I-65- Inner Loop",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "141652",
+                        "link_direction": "EB",
+                        "replica_id": ["120905454_0+"]
+                    },
+                    "1": {
+                        "link_id": "206003",
+                        "link_direction": "EB",
+                        "replica_id": []
+                    },
+                    "2": {
+                        "link_id": "117043",
+                        "link_direction": "WB",
+                        "replica_id": ["49577554_0+"]
+                    },
+                    "3": {
+                        "link_id": "206074",
+                        "link_direction": "WB",
+                        "replica_id": []
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 17",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "South of Shelby ",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141386",
+                        "link_direction": "EB",
+                        "replica_id": ["27877133_0+"]
+                    },
+                    "1": {
+                        "link_id": "141504",
+                        "link_direction": "WB",
+                        "replica_id": ["121304383_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 18",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "Woodland-Shelby - Inner Loop",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141376",
+                        "link_direction": "EB",
+                        "replica_id": ["276671447_0+"]
+                    },
+                    "1": {
+                        "link_id": "141507",
+                        "link_direction": "WB",
+                        "replica_id": ["121304367_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 19",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "US-41 - I-65 - Inner Loop",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141356",
+                        "link_direction": "EB",
+                        "replica_id": ["177371659_0+"]
+                    },
+                    "1": {
+                        "link_id": "141513",
+                        "link_direction": "WB",
+                        "replica_id": ["108045373_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US-41",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "142886",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["634001018_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 20",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "West of I-65-Inner Loop",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141879",
+                        "link_direction": "EB",
+                        "replica_id": ["27670189_0+"]
+                    },
+                    "1": {
+                        "link_id": "142006",
+                        "link_direction": "WB",
+                        "replica_id": ["41135836_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 21",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-65 - 431-Inner Loop",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "190127",
+                        "link_direction": "EB",
+                        "replica_id": ["53624240_0+"]
+                    },
+                    "1": {
+                        "link_id": "141888",
+                        "link_direction": "WB",
+                        "replica_id": ["974945033_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US-11",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "142900",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["48729775_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 22",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "North of 431-inner loop",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "190842",
+                        "link_direction": "EB",
+                        "replica_id": ["27670259_0+"]
+                    },
+                    "1": {
+                        "link_id": "206035",
+                        "link_direction": "EB",
+                        "replica_id": []
+                    },
+                    "2": {
+                        "link_id": "141907",
+                        "link_direction": "WB",
+                        "replica_id": ["980568551_0+"]
+                    },
+                    "3": {
+                        "link_id": "206037",
+                        "link_direction": "WB",
+                        "replica_id": []
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US-11",
+                "links_number": 1,
+                "links": {
+                    "0": {
+                        "link_id": "142912",
+                        "link_direction": "EB/WB",
+                        "replica_id": ["48729772_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 23",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "North of Inner Loop West Side",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "141341",
+                        "link_direction": "EB",
+                        "replica_id": ["180935171_0+"]
+                    },
+                    "1": {
+                        "link_id": "141516",
+                        "link_direction": "WB",
+                        "replica_id": ["27669629_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "ScreenLine 24",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "North of Inner Loop Eest Side",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "141914",
+                        "link_direction": "EB",
+                        "replica_id": ["27670259_0+"]
+                    },
+                    "1": {
+                        "link_id": "206040",
+                        "link_direction": "EB",
+                        "replica_id": []
+                    },
+                    "2": {
+                        "link_id": "142000",
+                        "link_direction": "WB",
+                        "replica_id": ["980568551_0+"]
+                    },
+                    "3": {
+                        "link_id": "206036",
+                        "link_direction": "WB",
+                        "replica_id": []
+                    }
+                }
+            }
+        }
+    }
+]

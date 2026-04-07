@@ -1,0 +1,48 @@
+# projects.yaml — Central project registry
+#
+# Add one entry per project. The key (e.g. i24, i285) is used with
+# the --project argument when starting the watcher:
+#
+#     python run_revenue_watcher.py --project i285
+#
+# Paths can be absolute (recommended) or relative to this file's directory.
+# ─────────────────────────────────────────────────────────────────────────────
+
+projects:
+
+  i24:
+    label: "I-24 (Nashville, TN)"
+    time_periods: [AM1, AM2, AM3, AM4, AM5, MD, PM1, PM2, PM3, PM4, OP]
+    valid_years: [2025, 2035, 2045, 2055]
+    vehicle_classes: [SOV, HOV, LGV, EXT, MT, HT]
+    toll_volume_cols:
+      SOV: V_SOV
+      HOV: V_HOV
+      LGV: V_LGV
+      EXT: V_EXT
+      MT:  V_MT
+      HT:  V_HT
+      TOT: V_TOT
+    db_path:            "ModelRuns/I24/i24_revenue.db"
+    model_runs_path:    "ModelRuns/I24"
+    configuration_path: "configuration/I24"
+    count_folder:       "datasets/I24/Counts-with-PE"
+
+  i285:
+    label: "I-285 (Atlanta, GA)"
+    time_periods: [AM1, AM2, AM3, AM4, MD, PM1, PM2, PM3, PM4, PM5, OP]
+    valid_years: [2024, 2030, 2033, 2040, 2050, 2060]
+    vehicle_classes: [SOV, HOV, LGV, EXT, MT, HTB, HTNB]
+    toll_volume_cols:
+      SOV:  V_SOV
+      HOV:  V_HOV
+      LGV:  V_LGV
+      EXT:  V_EXT
+      MT:   V_MT
+      HTB:  V_HTB
+      HTNB: V_HTNB
+      TOT:  V_TOT
+    db_path:            "ModelRuns/I285/i285_revenue.db"
+    model_runs_path:    "ModelRuns/I285"
+    configuration_path: "configuration/I285"
+    count_folder:       "datasets/I285"

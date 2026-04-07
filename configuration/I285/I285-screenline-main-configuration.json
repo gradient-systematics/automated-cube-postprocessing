@@ -1,0 +1,955 @@
+[
+    {
+        "screenline_name": "North of I-285 corridor (including SR 400 section of the corridor)",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-75",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "55452_55460",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["119686445_0+"]
+                    },
+                    "1": {
+                        "link_id": "401648_401647",
+                        "link_direction": "NB",
+                        "link_type": "EL",
+                        "replica_id": ["606819818_1+"]
+                    },
+                    "2": {
+                        "link_id": "10503_55449",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["359612963_0+"]
+                    },
+                    "3": {
+                        "link_id": "401647_401648",
+                        "link_direction": "SB",
+                        "link_type": "EL",
+                        "replica_id": ["606819818_1+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "SR 400",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "281096_501215",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["297582984_0+"]
+                    },
+                    "1": {
+                        "link_id": "501230_503397",
+                        "link_direction": "NB",
+                        "link_type": "CD",
+                        "replica_id": ["1021041255_1+"]
+                    },
+                    "2": {
+                        "link_id": "503461_281589",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["978323262_0+"]
+                    },
+                    "3": {
+                        "link_id": "503462_501210",
+                        "link_direction": "SB",
+                        "link_type": "CD",
+                        "replica_id": ["1086818016_0+"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "SR 141",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "90168_90173",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["96438767_0+"]
+                    },
+                    "1": {
+                        "link_id": "10526_90162",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["112401200_0+"]
+                    }
+                }
+            },
+            "3": {
+                "line_name": "US 23",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "246271_246270",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["978120168_0+"]
+                    },
+                    "1": {
+                        "link_id": "246270_246271",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["172064036_0+"]
+                    }
+                }
+            },
+            "4": {
+                "line_name": "I-85",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "257243_91127",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["119686461_0+"]
+                    },
+                    "1": {
+                        "link_id": "403288_403289",
+                        "link_direction": "NB",
+                        "link_type": "HOV",
+                        "replica_id": ["1124205308_0+"]
+                    },
+                    "2": {
+                        "link_id": "91126_257244",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["561310252_0+"]
+                    },
+                    "3": {
+                        "link_id": "403255_403256",
+                        "link_direction": "SB",
+                        "link_type": "HOV",
+                        "replica_id": ["1116501952_1+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "South of I-285 Top End corridor",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-75",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "333383_16131",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["9133189_0+"]
+                    },
+                    "1": {
+                        "link_id": "401362_401363",
+                        "link_direction": "NB",
+                        "link_type": "HOV",
+                        "replica_id": [""]
+                    },
+                    "2": {
+                        "link_id": "16133_335067",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["9262561_0+"]
+                    },
+                    "3": {
+                        "link_id": "401010_401011",
+                        "link_direction": "SB",
+                        "link_type": "HOV",
+                        "replica_id": [""]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "SR 400",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "59864_502606",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["718214590_0+"]
+                    },
+                    "1": {
+                        "link_id": "59878_60536",
+                        "link_direction": "NB",
+                        "link_type": "CD",
+                        "replica_id": ["966713384_0+"]
+                    },
+                    "2": {
+                        "link_id": "10538_199020",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["678214175_1+"]
+                    },
+                    "3": {
+                        "link_id": "60539_199016",
+                        "link_direction": "SB",
+                        "link_type": "CD",
+                        "replica_id": ["880067134_0+"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "I-85",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "208943_257248",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["370411020_0+"]
+                    },
+                    "1": {
+                        "link_id": "403277_403278",
+                        "link_direction": "NB",
+                        "link_type": "HOV",
+                        "replica_id": ["1124205308_0+"]
+                    },
+                    "2": {
+                        "link_id": "89206_273034",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["370411022_0+"]
+                    },
+                    "3": {
+                        "link_id": "403268_403269",
+                        "link_direction": "SB",
+                        "link_type": "HOV",
+                        "replica_id": ["1116501952_1+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "East of I-285 corridor",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "US 29",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "256030_256045",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["46733435_3+"]
+                    },
+                    "1": {
+                        "link_id": "256045_256030",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["1059278806_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US 78",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "257327_208891",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["119994756_0+"]
+                    },
+                    "1": {
+                        "link_id": "197550_257326",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["876494623_0+"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "SR 10",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "305953_128425",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["1054647127_0+"]
+                    },
+                    "1": {
+                        "link_id": "128425_305953",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["969992146_2+"]
+                    }
+                }
+            },
+            "3": {
+                "line_name": "US 278",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "244185_84671",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["1117745609_3+"]
+                    },
+                    "1": {
+                        "link_id": "84671_244185",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["541843280_1+"]
+                    }
+                }
+            },
+            "4": {
+                "line_name": "I-20",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "319873_319725",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["176229021_1+"]
+                    },
+                    "1": {
+                        "link_id": "83716_319872",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["195697434_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "South of I-285 EL East-West corridor",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-285 East",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "80056_257926",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["64168467_0+"]
+                    },
+                    "1": {
+                        "link_id": "80090_321948",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["124550334_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "I-285 West",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "281008_35631",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["230250691_0+"]
+                    },
+                    "1": {
+                        "link_id": "257312_35544",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["182423731_1+"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "I-20 East",
+                "links_number": 4,
+                "links": {
+                    "0": {
+                        "link_id": "79934_257920",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["876546917_0+"]
+                    },
+                    "1": {
+                        "link_id": "402079_402080",
+                        "link_direction": "EB",
+                        "link_type": "HOV",
+                        "replica_id": [""]
+                    },
+                    "2": {
+                        "link_id": "257919_196389",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["9270587_1+"]
+                    },
+                    "3": {
+                        "link_id": "402004_402005",
+                        "link_direction": "WB",
+                        "link_type": "HOV",
+                        "replica_id": [""]
+                    }
+                }
+            },
+            "3": {
+                "line_name": "I-20 West",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "199729_46297",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["477209397_0+"]
+                    },
+                    "1": {
+                        "link_id": "46298_199728",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["630401536_0+"]
+                    }
+                }
+            },
+            "4": {
+                "line_name": "I-85",
+                "links_number": 6,
+                "links": {
+                    "0": {
+                        "link_id": "257015_50755",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["949112684_0+"]
+                    },
+                    "1": {
+                        "link_id": "401255_401256",
+                        "link_direction": "NB",
+                        "link_type": "HOV",
+                        "replica_id": [""]
+                    },
+                    "2": {
+                        "link_id": "256701_50751",
+                        "link_direction": "NB",
+                        "link_type": "Ramp",
+                        "replica_id": ["39160892_0+"]
+                    },
+                    "3": {
+                        "link_id": "50754_256683",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["119686426_0+"]
+                    },
+                    "4": {
+                        "link_id": "401118_401119",
+                        "link_direction": "SB",
+                        "link_type": "HOV",
+                        "replica_id": [""]
+                    },
+                    "5": {
+                        "link_id": "50754_50747",
+                        "link_direction": "SB",
+                        "link_type": "Ramp",
+                        "replica_id": ["9236888_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "West of I-285 corridor",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "US 41",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "54499_257223",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["88144352_2+"]
+                    },
+                    "1": {
+                        "link_id": "257223_54499",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["339855877_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "Atlanta Rd",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "40535_212367",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["1029600822_0+"]
+                    },
+                    "1": {
+                        "link_id": "212367_40535",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["1046198034_0+"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "Cobb Dr",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "40404_40410",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["129601752_0+"]
+                    },
+                    "1": {
+                        "link_id": "40410_40404",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["270654533_0+"]
+                    }
+                }
+            },
+            "3": {
+                "line_name": "US 78",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "35909_35916",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["746011047_0+"]
+                    },
+                    "1": {
+                        "link_id": "35916_35909",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["746008999_0+"]
+                    }
+                }
+            },
+            "4": {
+                "line_name": "I-20",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "300913_35513",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["121200909_0+"]
+                    },
+                    "1": {
+                        "link_id": "256709_35470",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["46219878_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "I-285 and US 278 (East)",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-285",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "336110_84703",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["630048308_0+"]
+                    },
+                    "1": {
+                        "link_id": "336097_502584",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["630048307_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "US 278",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "244174_82157",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["1061360230_17+"]
+                    },
+                    "1": {
+                        "link_id": "82157_244174",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": [""]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "I-285 and Henderson Mill Rd (East)",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-285",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "89331_257025",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["41108313_0+"]
+                    },
+                    "1": {
+                        "link_id": "336090_89328",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["41108274_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "Henderson Mill Rd",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "89319_89432",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["9187157_15+"]
+                    },
+                    "1": {
+                        "link_id": "89432_89319",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": [""]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "I-285 and Motor Industrial Way (Top End)",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-285",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "90026_336087",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["879567130_0+"]
+                    },
+                    "1": {
+                        "link_id": "336118_90027",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["560769425_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "Motor Industrial Way",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "90035_90033",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["1123597446_0+"]
+                    },
+                    "1": {
+                        "link_id": "90033_90035",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["1031077645_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "I-285 and Hammond Dr & Lake Hearn Dr (Top End)",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-285",
+                "links_number": 6,
+                "links": {
+                    "0": {
+                        "link_id": "199599_245729",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["174551327_1+"]
+                    },
+                    "1": {
+                        "link_id": "501183_501184",
+                        "link_direction": "EB",
+                        "link_type": "FR",
+                        "replica_id": ["1005386535_0+"]
+                    },
+                    "2": {
+                        "link_id": "501180_501185",
+                        "link_direction": "EB",
+                        "link_type": "FR",
+                        "replica_id": ["1005361173_0+"]
+                    },
+                    "3": {
+                        "link_id": "257817_60734",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["1060684714_0+"]
+                    },
+                    "4": {
+                        "link_id": "501191_501192",
+                        "link_direction": "WB",
+                        "link_type": "FR",
+                        "replica_id": ["500530271_1+"]
+                    },
+                    "5": {
+                        "link_id": "501190_501197",
+                        "link_direction": "WB",
+                        "link_type": "FR",
+                        "replica_id": ["1060684716_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "Hammond Dr",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "269467_502666",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["529548605_0+"]
+                    },
+                    "1": {
+                        "link_id": "502666_269467",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["630391659_0+"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "Lake Hearn Dr",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "234848_60642",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["528760185_0+"]
+                    },
+                    "1": {
+                        "link_id": "60642_234848",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["9179936_0+"]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "I-285 and Mt Vernon Hwy (Top End)",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-285",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "336076_59554",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["590605562_0+"]
+                    },
+                    "1": {
+                        "link_id": "301355_330975",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": ["42850863_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "Mt Vernon Hwy",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "59633_59662",
+                        "link_direction": "EB",
+                        "link_type": "GP",
+                        "replica_id": ["529558667_0+"]
+                    },
+                    "1": {
+                        "link_id": "59662_59633",
+                        "link_direction": "WB",
+                        "link_type": "GP",
+                        "replica_id": [""]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "I-285 and Atlanta Rd & Cumberland Pkwy (West)",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-285",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "41073_280993",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["440131537_0+"]
+                    },
+                    "1": {
+                        "link_id": "280992_41071",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["573676268_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "Atlanta Rd",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "40993_241987",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["277655486_0+"]
+                    },
+                    "1": {
+                        "link_id": "241987_40993",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": [""]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "Cumberland Pkwy",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "41070_54215",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["243482757_6+"]
+                    },
+                    "1": {
+                        "link_id": "54215_41070",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": [""]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "I-285 and Cobb Dr (West)",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-285",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "336066_502793",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["59577619_0+"]
+                    },
+                    "1": {
+                        "link_id": "336102_40433",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["573676294_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "S Cobb Dr",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "40454_40458",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["1148430883_0+"]
+                    },
+                    "1": {
+                        "link_id": "40458_40454",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": [""]
+                    }
+                }
+            }
+        }
+    },
+    {
+        "screenline_name": "I-285 and SR 70 & Bolton Rd (West)",
+        "line_name_numbers": {
+            "0": {
+                "line_name": "I-285",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "281023_35902",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["573683969_0+"]
+                    },
+                    "1": {
+                        "link_id": "336106_281020",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["573683965_0+"]
+                    }
+                }
+            },
+            "1": {
+                "line_name": "SR 70",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "284511_281024",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["288209514_0+"]
+                    },
+                    "1": {
+                        "link_id": "281024_284511",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": ["288209518_0+"]
+                    }
+                }
+            },
+            "2": {
+                "line_name": "Bolton Rd",
+                "links_number": 2,
+                "links": {
+                    "0": {
+                        "link_id": "35877_35897",
+                        "link_direction": "NB",
+                        "link_type": "GP",
+                        "replica_id": ["9267037_0+"]
+                    },
+                    "1": {
+                        "link_id": "35897_35877",
+                        "link_direction": "SB",
+                        "link_type": "GP",
+                        "replica_id": [""]
+                    }
+                }
+            }
+        }
+    }
+]
